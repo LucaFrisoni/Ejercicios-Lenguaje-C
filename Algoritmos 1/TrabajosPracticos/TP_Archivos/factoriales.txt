@@ -1,0 +1,4 @@
+El factorial de 1 es => 1
+El factorial de 2 es => 2
+El factorial de 6 es => 720
+El factorial de 0 es => 1

@@ -1,0 +1,3 @@
+Los numeros primos son:
+11
+2

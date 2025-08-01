@@ -1,0 +1,20 @@
+// 7) Implementar una función que retorna un puntero a un vector de n struct del
+// tipo t_alumno (ver anexo), el cual apunta a un bloque de memoria dinámica,
+// respetando la siguiente declaración. En caso de no poder reservar la memoria,
+// retornar NULL.
+// t_alumno* crear_alumnos(int n);
+#include <stdio.h>
+#include <stdlib.h>
+typedef struct
+{
+    int padron;
+    char nombre[30];
+    char apellido[30];
+} t_alumno;
+
+t_alumno *crear_alumnos(int n)
+{
+    t_alumno *memo_vector_alumnos_dinamico;
+    memo_vector_alumnos_dinamico = malloc(sizeof(t_alumno) * n);
+    return memo_vector_alumnos_dinamico;
+}
